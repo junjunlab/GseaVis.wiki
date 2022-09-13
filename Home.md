@@ -275,7 +275,7 @@ lapply(terms, function(x){
 cowplot::plot_grid(plotlist = gseaList,ncol = 2,align = 'hv')
 ```
 
-![](https://files.mdnice.com/user/15573/869adc70-26b4-4b1b-979f-71ed1cda22af.png)
+![image](https://user-images.githubusercontent.com/64965509/189856028-e3dd0a97-a920-46ae-9a93-5ff033052579.png)
 
 Retain curve and heatmap:
 
